@@ -25,10 +25,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0709-to-lower-case](https://github.com/Sandesh-Pro07/Leetcode-Problem-Submission/tree/master/0709-to-lower-case) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sandesh-Pro07/Leetcode-Problem-Submission/tree/master/1796-second-largest-digit-in-a-string) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sandesh-Pro07/Leetcode-Problem-Submission/tree/master/0001-two-sum) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sandesh-Pro07/Leetcode-Problem-Submission/tree/master/1796-second-largest-digit-in-a-string) |
 ## Prefix Sum
 |  |
 | ------- |
